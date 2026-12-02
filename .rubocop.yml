@@ -14,3 +14,8 @@ Style/Documentation:
 
 Metrics/MethodLength:
   Max: 50
+
+Metrics/BlockLength:
+  Exclude:
+    - '**/*.gemspec'
+    - spec/**/*

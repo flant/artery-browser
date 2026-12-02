@@ -2,7 +2,7 @@ PATH
   remote: .
   specs:
     artery-browser (0.1.6)
-      rack (~> 3.2)
+      rack (>= 2.0, < 4)
 
 GEM
   remote: https://rubygems.org/
@@ -65,7 +65,6 @@ DEPENDENCIES
   artery-browser!
   bundler (~> 2.6.9)
   ostruct (~> 0.6.3)
-  rack (~> 3.2)
   rack-test
   rake (~> 13.3)
   rspec (~> 3.13)
