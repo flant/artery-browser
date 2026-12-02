@@ -32,7 +32,7 @@ module Artery
             if request.env['REQUEST_URI'].end_with?('/')
               [200, { 'content-type' => 'text/html;charset=utf-8' }, [INDEX_HTML]]
             else
-              [302, { 'Location' => "#{request.env['REQUEST_URI']}/" }, []]
+              [302, { 'location' => "#{request.env['REQUEST_URI']}/" }, []]
             end
           end
         end

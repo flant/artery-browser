@@ -1,8 +1,8 @@
 PATH
   remote: .
   specs:
-    artery-browser (0.1.6)
-      rack (~> 3.2)
+    artery-browser (0.1.7)
+      rack (>= 2.0, < 4)
 
 GEM
   remote: https://rubygems.org/
