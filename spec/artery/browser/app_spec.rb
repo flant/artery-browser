@@ -6,7 +6,8 @@ require 'artery/browser/app'
 RSpec.describe Artery::Browser::App do
   include Rack::Test::Methods
 
-  let(:app) { described_class.build }
+  # Rack::Lint checks every response against the spec of the rack version in use.
+  let(:app) { Rack::Lint.new(described_class.build) }
 
   it 'serves the index page' do
     get '/', {}, 'REQUEST_URI' => '/artery/'
